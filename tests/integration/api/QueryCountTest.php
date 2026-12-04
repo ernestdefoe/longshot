@@ -95,6 +95,6 @@ class QueryCountTest extends TestCase
     {
         $this->book(3);
 
-        $this->assertLessThanOrEqual(8, $this->queries("/api/longshot", 0));
+        $this->assertLessThanOrEqual(8, $this->queries('/api/longshot', 0));
     }
 }

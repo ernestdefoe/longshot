@@ -4,8 +4,8 @@ namespace ErnestDefoe\Longshot\Feed;
 
 use Carbon\Carbon;
 use ErnestDefoe\Longshot\Model\Team;
-use Illuminate\Contracts\Filesystem\Factory;
 use Illuminate\Contracts\Filesystem\Cloud;
+use Illuminate\Contracts\Filesystem\Factory;
 use Illuminate\Database\ConnectionInterface;
 use Intervention\Image\ImageManager;
 use Psr\Log\LoggerInterface;
