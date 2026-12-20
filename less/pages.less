@@ -66,7 +66,7 @@
 }
 
 .Longshot-oddsformat {
-  margin-left: auto;
+  margin-inline-start: auto;
   font-size: 12px;
 }
 
@@ -161,14 +161,14 @@
 }
 
 .Longshot-event-more {
-  margin-left: auto;
+  margin-inline-start: auto;
 }
 
 .Longshot-badge {
   display: inline-block;
   min-width: 18px;
   padding: 0 6px;
-  margin-left: 6px;
+  margin-inline-start: 6px;
   border-radius: 9px;
   background: var(--button-primary-bg);
   color: var(--button-primary-color);
@@ -201,8 +201,8 @@
   gap: 8px;
   min-width: 0;
   // The team's own colour, when a provider gave one: a thin bar.
-  border-left: 3px solid var(--team-color, transparent);
-  padding-left: 6px;
+  border-inline-start: 3px solid var(--team-color, transparent);
+  padding-inline-start: 6px;
 
   img {
     flex: none;
@@ -217,7 +217,7 @@
 }
 
 .Longshot-team-score {
-  margin-left: auto;
+  margin-inline-start: auto;
 }
 
 .Longshot-odds {
@@ -286,7 +286,7 @@
 
 .Longshot-pill {
   display: inline-block;
-  margin-left: 6px;
+  margin-inline-start: 6px;
   padding: 1px 8px;
   border-radius: 999px;
   background: var(--control-bg);
@@ -308,7 +308,7 @@
 }
 
 .Longshot-bet-head .Longshot-pill {
-  margin-left: auto;
+  margin-inline-start: auto;
 }
 
 .Longshot-bet-legs,
@@ -349,7 +349,7 @@
   font-size: 13px;
 
   time {
-    margin-left: auto;
+    margin-inline-start: auto;
   }
 }
 
@@ -498,7 +498,7 @@
 
   dd {
     margin: 0;
-    text-align: right;
+    text-align: end;
   }
 }
 
@@ -525,7 +525,7 @@
   th,
   td {
     padding: 8px 6px;
-    text-align: left;
+    text-align: start;
     border-bottom: 1px solid var(--control-bg);
   }
 
@@ -590,8 +590,8 @@
   .Longshot-slip {
     position: fixed;
     top: auto;
-    left: 0;
-    right: 0;
+    inset-inline-start: 0;
+    inset-inline-end: 0;
     bottom: 0;
     z-index: var(--zindex-composer);
     border-radius: 12px 12px 0 0;
@@ -620,7 +620,7 @@
   }
 
   .Longshot-slip-bar-returns {
-    margin-left: auto;
+    margin-inline-start: auto;
     color: var(--muted-color);
     font-weight: normal;
   }
@@ -638,4 +638,9 @@
   .Longshot-slip-head {
     display: none;
   }
+}
+
+// Right-to-left: the back arrow points the reading way.
+:dir(rtl) .Longshot-eventpage > .Button .fa-arrow-left {
+  transform: scaleX(-1);
 }
