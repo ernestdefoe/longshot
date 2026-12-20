@@ -17,7 +17,7 @@ use Psr\Http\Message\ServerRequestInterface;
 use Psr\Http\Server\RequestHandlerInterface;
 
 /**
- * GET /api/longshot/leaderboard?period=week|month|all&by=profit|balance
+ * GET /api/longshot/leaderboard?period=week|month|all&by=profit|balance.
  *
  * Profit counts settled bets and settled exchange matches alike, by when they
  * were settled. Members who keep their wallet private, and members the viewer

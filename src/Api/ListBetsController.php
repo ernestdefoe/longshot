@@ -14,7 +14,7 @@ use Psr\Http\Message\ServerRequestInterface;
 use Psr\Http\Server\RequestHandlerInterface;
 
 /**
- * GET /api/longshot/bets?user=&status=open|settled&offset=
+ * GET /api/longshot/bets?user=&status=open|settled&offset=.
  *
  * 🚨 A member's own bets, all of them. Somebody else's: only when the forum
  * shows bet history, the member has not made theirs private, the actor may

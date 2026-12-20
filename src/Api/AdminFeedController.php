@@ -9,7 +9,6 @@ use ErnestDefoe\Longshot\Feed\Importer;
 use ErnestDefoe\Longshot\Feed\Leagues;
 use ErnestDefoe\Longshot\Feed\Logos;
 use ErnestDefoe\Longshot\Feed\Providers;
-use ErnestDefoe\Longshot\Feed\Providers\Cfbd;
 use ErnestDefoe\Longshot\Model\Team;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;

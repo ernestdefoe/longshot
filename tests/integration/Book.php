@@ -56,7 +56,9 @@ trait Book
             $market->status = Market::OPEN;
             $market->feed = $event->picks_event_id !== null;
             $market->save();
-            $ids[match ($type) { Market::MONEYLINE => 'ml', Market::SPREAD => 'spread', default => 'total' }] = $market->id;
+            $ids[match ($type) {
+                Market::MONEYLINE => 'ml', Market::SPREAD => 'spread', default => 'total'
+            }] = $market->id;
 
             foreach ($prices as $key => $odds) {
                 $s = new Selection();

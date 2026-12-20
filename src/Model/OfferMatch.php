@@ -8,7 +8,7 @@ use Flarum\User\User;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 /**
- * A layer's match against an offer. (Named so because `match` is a PHP keyword.)
+ * A layer's match against an offer. (Named so because `match` is a PHP keyword.).
  *
  * @property int         $id
  * @property int         $offer_id

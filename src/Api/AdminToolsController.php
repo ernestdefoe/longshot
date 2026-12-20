@@ -25,7 +25,7 @@ use Psr\Http\Server\RequestHandlerInterface;
  * GET  /api/longshot/admin/limits          groups and their limits
  * POST /api/longshot/admin/limits          { limits: { groupId: { max_stake, daily_limit, allowance } } }
  * POST /api/longshot/admin/grants          { user, amount }: add or take points by hand
- * POST /api/longshot/admin/sync            import from Picks, fetch odds and settle, now
+ * POST /api/longshot/admin/sync            import from Picks, fetch odds and settle, now.
  */
 class AdminToolsController implements RequestHandlerInterface
 {
