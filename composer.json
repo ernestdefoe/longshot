@@ -55,7 +55,8 @@
             },
             "optional-dependencies": [
                 "ernestdefoe/picks",
-                "fof/gamification"
+                "fof/gamification",
+                "ianm/gravatar"
             ]
         }
     },
@@ -63,7 +64,8 @@
         "ernestdefoe/picks": "^2.0",
         "flarum/phpstan": "^2.0",
         "flarum/testing": "^2.0",
-        "fof/gamification": "^2.0"
+        "fof/gamification": "^2.0",
+        "ianm/gravatar": "^2.0"
     },
     "config": {
         "sort-packages": true
@@ -86,5 +88,8 @@
         "test:unit": "Runs the unit tests (odds, grading, feed parsing)."
     },
     "minimum-stability": "beta",
-    "prefer-stable": true
+    "prefer-stable": true,
+    "suggest": {
+        "ianm/gravatar": "Bets and boards show the same Gravatar pictures as the rest of the forum."
+    }
 }

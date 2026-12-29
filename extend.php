@@ -18,6 +18,7 @@
 use ErnestDefoe\Longshot\Api;
 use ErnestDefoe\Longshot\Console;
 use ErnestDefoe\Longshot\Notification;
+use ErnestDefoe\Longshot\Pictures;
 use ErnestDefoe\Longshot\Settlement;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\ForumResource;
@@ -130,4 +131,8 @@ return [
                 ->visible(fn ($forum, Context $context) => $context->getActor()->isAdmin())
                 ->get(fn () => resolve(\ErnestDefoe\Longshot\Config::class)->adminFacts()),
         ]),
+
+    (new Extend\Conditional())
+        // Members' pictures follow the Gravatar extension's settings.
+        ->whenExtensionEnabled('ianm-gravatar', fn () => [new Pictures()]),
 ];

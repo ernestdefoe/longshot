@@ -16,7 +16,7 @@ use Illuminate\Support\Collection;
  */
 class Presenter
 {
-    public function __construct(private SlugManager $slugs)
+    public function __construct(private SlugManager $slugs, private Pictures $pictures)
     {
     }
 
@@ -149,7 +149,7 @@ class Presenter
             'id' => $user->id,
             'username' => $user->username,
             'displayName' => $user->display_name,
-            'avatarUrl' => $user->avatar_url,
+            'avatarUrl' => $this->pictures->of($user),
             'slug' => $this->slugs->forResource(User::class)->toSlug($user),
         ];
     }
