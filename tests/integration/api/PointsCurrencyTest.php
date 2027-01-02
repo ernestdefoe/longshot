@@ -28,7 +28,7 @@ class PointsCurrencyTest extends TestCase
             $this->markTestSkipped('This FoF Gamification has no point grants.');
         }
 
-        $this->extension('fof-gamification', 'ernestdefoe-longshot');
+        $this->extension('flarum-tags', 'fof-gamification', 'ernestdefoe-longshot');
         $this->setting('ernestdefoe-longshot.currency', 'points');
         $this->setting('ernestdefoe-longshot.starting_balance', 300);
         $this->setting('ernestdefoe-longshot.allowance', 0);
@@ -62,7 +62,7 @@ class PointsCurrencyTest extends TestCase
         $this->assertSame(3, $this->database()->table('gamification_point_grants')->where('user_id', 2)->where('source', 'longshot')->count());
 
         // A recount from votes keeps the grants: points do not drift back.
-        \FoF\Gamification\Vote::updateUserVotes($this->user(2))->save();
+        $this->app()->getContainer()->make(\FoF\Gamification\Gamification::class)->recount([2], []);
         $this->assertSame(400, $this->votes(2));
     }
 }
